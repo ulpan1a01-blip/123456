@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallup — Главная</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #111;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header .logo {
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #111;
+      font-size: 14px;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+      padding: 50px 60px;
+    }
+
+    .card {
+      border: 1px solid #eee;
+      padding: 20px;
+      border-radius: 8px;
+      background: #fafafa;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .tag {
+      color: #008040;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    
+    .indicators {
+      background: #f6f6f6;
+      padding: 60px;
+    }
+
+    .indicators h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .indicator-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 25px;
+    }
+
+    .indicator {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .indicator h4 {
+      color: #008040;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    .indicator p {
+      font-size: 14px;
+    }
+
+    .report {
+      padding: 60px;
+      background: #1a1a1a;
+      color: #fff;
+      text-align: center;
+    }
+
+    .report h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .report p {
+      font-size: 16px;
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+
+    .report a {
+      display: inline-block;
+      background: #007f5f;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .report a:hover {
+      background: #00a06e;
+    }
+
+    
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #eee;
+      font-size: 14px;
+      background: #fafafa;
+    }
+
+    footer a {
+      color: #008040;
+      text-decoration: none;
+    }
+
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">GALLUP</div>
+    <nav>
+      <ul>
+        <li><a href="#">Workplace Advisory</a></li>
+        <li><a href="#">CliftonStrengths</a></li>
+        <li><a href="#">Research & Polling</a></li>
+        <li><a href="#">Courses & Events</a></li>
+        <li><a href="#">News & Insights</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="main-grid">
+    <div class="card">
+      <img src="Снимок экрана 2025-10-29 в 10.31.18.png" alt="1">
+      <div class="tag">Workplace</div>
+      <h3>Anemic Employee Engagement Points to Leadership Challenges</h3>
+      <p>Flattening engagement reflects a shift in how leaders must manage performance.</p>
+    </div>
+
+    <div class="card">
+      <img src="Снимок экрана 2025-10-29 в 10.32.11.png" alt="">
+      <div class="tag">World</div>
+      <h3>Tracking the World’s Emotional Health</h3>
+      <p>Gallup’s new report shows negative emotions remain high with implications for global peace and health.</p>
+    </div>
+
+    <div class="card">
+      <img src="Снимок экрана 2025-10-29 в 10.32.23.png" alt="">
+      <div class="tag">Politics</div>
+      <h3>Congress’ Job Rating Sinks to 15%; Trump’s Steady at 41%</h3>
+      <p>Congress' approval rating has sunk to 15%, mainly due to a sharp decline among Republicans.</p>
+    </div>
+  </section>
+
+  <section class="indicators">
+    <h2>Global Indicators</h2>
+    <div class="indicator-grid">
+      <div class="indicator">
+        <h4>Indicator</h4>
+        <p>Employee Engagement</p>
+      </div>
+      <div class="indicator">
+        <h4>Indicator</h4>
+        <p>Economic Performance & Financial Security</p>
+      </div>
+      <div class="indicator">
+        <h4>Indicator</h4>
+        <p>Hybrid Work</p>
+      </div>
+      <div class="indicator">
+        <h4>Indicator</h4>
+        <p>Employee Retention & Attraction</p>
+      </div>
+      <div class="indicator">
+        <h4>Indicator</h4>
+        <p>Life Evaluation Index</p>
+      </div>
+      <div class="indicator">
+        <h4>Indicator</h4>
+        <p>Employee Wellbeing</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="report">
+    <h2>State of the World’s Emotional Health 2025</h2>
+    <p>Get insights on how daily emotions — from worry and stress to enjoyment and respect — connect to peace, wellbeing and global stability.</p>
+    <a href="#">Read the Report</a>
+  </section>
+
+  <footer>
+    Subscribe to Our Newsletters — <a href="#">Sign up here</a>
+  </footer>
+
+</body>
+</html>
